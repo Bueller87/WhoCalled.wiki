@@ -7,3 +7,14 @@ As a user, I can see all the call logs (incoming and outgoing) on my phone.
 
 # Extra Credit
 Updates right after the phone call ends without pull-to-refresh
+
+# Q&A
+Q1: What are the libraries or frameworks you have chosen? and why?
+A1:
+
+Q2: If you had more time, what would you have done better?
+A2:
+
+Q3: What are some of the key architecture considerations?
+A3:
+
