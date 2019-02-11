@@ -10,12 +10,15 @@ Updates right after the phone call ends without pull-to-refresh
 
 ## Q&A
 **Q1:** What are the libraries or frameworks you have chosen? and why?
+
 **A1:** Android ViewModel, LiveData, Fragments, Broadcast Receiver,  Butterknife.
 
 **Q2:** If you had more time, what would you have done better?
+
 **A2:** I tested the permissions and call management for API levels (19,24,27,28), and found several inconsistencies that led to bugs. So there are probably more issues on different Android builds that I didn't have time to test.
 
 
-**Q3: **What are some of the key architecture considerations?
+**Q3:** What are some of the key architecture considerations?
+
 **A3:** My overall approach was to implement a clean, extendable and testable example. We all have built prototypes that become the product before. With this in mind I chose an extensible MVVM design pattern using the Android Architecture Components.
 
