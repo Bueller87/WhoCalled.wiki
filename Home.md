@@ -8,22 +8,22 @@ As a user, I can see all the call logs (incoming and outgoing) on my phone.
 ## Extra Credit
 - [x] Refresh - Using pull-to-refresh. (Bonus point: Update right after the phone call ends without pull-to-refresh)
 
-## Screenshot
-<img src="https://drive.google.com/file/d/1RI74e1EXtnxQGWGEmNDhqIvg8DxAkVKB" vspace="5" align= "left" width=275 >
-<br>
 ## Resources
 *   [Request App Permissions](https://developer.android.com/training/permissions/requesting) 
+*   [List Material Design - Two Line](https://material.io/design/components/lists.html#theming) 
+*   [Is the phone ringing?](http://gabesechansoftware.com/is-the-phone-ringing/#more-8) 
 
 ## Libraries
 *   [LiveData](https://developer.android.com/topic/libraries/architecture/livedata)
 *   [ViewModel](https://developer.android.com/topic/libraries/architecture/viewmodel)
 *   [DataBinding](https://developer.android.com/topic/libraries/data-binding/)
+*   [BroadcastReceiver](https://developer.android.com/reference/android/content/BroadcastReceiver)
 *   [Butterknife](https://github.com/JakeWharton/butterknife)Bind Android views and callbacks to fields and methods. 
 *   [Espresso](https://developer.android.com/training/testing/espresso/) Use Espresso to write concise, beautiful, and reliable Android UI tests.
 
 ## Q&A
 **Q1:** What are the libraries or frameworks you have chosen? and why?<br>
-**A1:** AAC ViewModel and LiveData; Fragments; Broadcast Receiver;  Butterknife.
+**A1:** 
 
 **Q2:** If you had more time, what would you have done better?<br>
 **A2:** I tested the permissions and call management for API levels (19,24,27,28), and found several inconsistencies that led to bugs. So there are probably more issues on different Android builds that I didn't have time to test.
