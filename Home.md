@@ -42,6 +42,7 @@ Also add:
 * Dependency Injection (Dagger 2)
 * [Implement navigation with the Navigation components](https://developer.android.com/topic/libraries/architecture/navigation/navigation-implementing)
 * Unit and UI tests using JUnit and Espresso.
+* Content provider queries (Contacts, Call Log) should be called off the main thread. 
 * Grouping calls with same number and date into one item. Just like the algorithm Brenton and I worked on during our phone interview.
 
 
