@@ -28,4 +28,3 @@ Also I would use Dagger2 and the Jetpack Navigation Architecture Component if I 
 
 ## Screen Shot
 ![Call Log UI](https://drive.google.com/file/d/1RI74e1EXtnxQGWGEmNDhqIvg8DxAkVKB/view)
-[Call Log UI](https://drive.google.com/file/d/1RI74e1EXtnxQGWGEmNDhqIvg8DxAkVKB/view)
