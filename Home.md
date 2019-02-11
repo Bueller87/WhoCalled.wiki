@@ -6,11 +6,19 @@ As a user, I can see all the call logs (incoming and outgoing) on my phone.
 - [x] Following information should be displayed in each cell - Phone number, Call direction (incoming, outgoing) and time-stamp Phone number, Call direction (incoming, outgoing) and time-stamp are displayed in a list
 
 ## Extra Credit
-- [x] Refresh - Using pull-to-refresh. (Bonus point: Update right after the phone call ends without pull-to-refresh)
+- [x] Refresh - Using pull-to-refresh. (**Bonus point: Update right after the phone call ends without pull-to-refresh**)
+
+## Checklist
+- [x] Is the app responsive?
+- [x] Is the code modular?
+- [x] Is the code following all the best practices?
+- [x] Have you run a lint tool?
 
 ## Screenshot
-<img src="screenshots/Screenshot_1.png" vspace="5" align= "left" width=275 >
-<br>
+<img src="https://github.com/Bueller87/WhoCalled/blob/master/screenshots/Screenshot_1.png" width="25%" height="25%" >
+
+***
+
 ## Resources
 *   [Request App Permissions](https://developer.android.com/training/permissions/requesting) 
 *   [List Material Design - Two Line](https://material.io/design/components/lists.html#theming) 
@@ -29,8 +37,11 @@ As a user, I can see all the call logs (incoming and outgoing) on my phone.
 **A1:** MVVM with Data Binding on Android has the benefits of easier testing and modularity, while also reducing the amount of glue code that we have to write to connect the view + model.
 
 **Q2:** If you had more time, what would you have done better?<br>
-**A2:** I tested the permissions and call management for API levels (19,24,27,28), and found several inconsistencies that led to bugs. So there are probably more issues on different Android builds that I didn't have time to test.
-Also I would use Dagger2 and the Jetpack Navigation Architecture Component if I were to add more functionality to this code base. 
+**A2:** I tested the permissions and call management (Broadcast Receiver) for API levels (19,24,27,28), and found several inconsistencies that led to bugs. So there are probably more issues on different Android builds that I didn't have time to test.
+Also add:
+* Dependency Injection (Dagger 2)
+* [Implement navigation with the Navigation components](https://developer.android.com/topic/libraries/architecture/navigation/navigation-implementing)
+* Unit and UI tests using JUnit and Espresso.
 
 
 **Q3:** What are some of the key architecture considerations?<br>
