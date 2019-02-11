@@ -9,8 +9,8 @@ As a user, I can see all the call logs (incoming and outgoing) on my phone.
 - [x] Refresh - Using pull-to-refresh. (Bonus point: Update right after the phone call ends without pull-to-refresh)
 
 ## Screenshot
-<img src="https://drive.google.com/file/d/1RI74e1EXtnxQGWGEmNDhqIvg8DxAkVKB/view" vspace="5" align= "left" width=275 >
-
+<img src="https://drive.google.com/file/d/1RI74e1EXtnxQGWGEmNDhqIvg8DxAkVKB" vspace="5" align= "left" width=275 >
+<br>
 ## Resources
 *   [Request App Permissions](https://developer.android.com/training/permissions/requesting) 
 
