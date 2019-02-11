@@ -1,22 +1,25 @@
 # User Story
 As a user, I can see all the call logs (incoming and outgoing) on my phone.
 
-***
-
 ## Requirements
-1. Up to 50 call log items are displayed
-2. Phone number, Call direction (incoming, outgoing) and time-stamp are displayed in a list
-
-***
+- [x] Up to 50 call log item should be displayed
+- [x] Following information should be displayed in each cell - Phone number, Call direction (incoming, outgoing) and time-stamp Phone number, Call direction (incoming, outgoing) and time-stamp are displayed in a list
 
 ## Extra Credit
-Updates right after the phone call ends without pull-to-refresh
+- [x] Refresh - Using pull-to-refresh. (Bonus point: Update right after the phone call ends without pull-to-refresh)
 
-***
-## Screen Shot
-[Call Log UI](https://drive.google.com/file/d/1RI74e1EXtnxQGWGEmNDhqIvg8DxAkVKB/view)
+## Screenshot
+<img src="https://drive.google.com/file/d/1RI74e1EXtnxQGWGEmNDhqIvg8DxAkVKB/view" vspace="5" align= "left" width=275 >
 
-***
+## Resources
+*   [Request App Permissions](https://developer.android.com/training/permissions/requesting) 
+
+## Libraries
+*   [LiveData](https://developer.android.com/topic/libraries/architecture/livedata)
+*   [ViewModel](https://developer.android.com/topic/libraries/architecture/viewmodel)
+*   [DataBinding](https://developer.android.com/topic/libraries/data-binding/)
+*   [Butterknife](https://github.com/JakeWharton/butterknife)Bind Android views and callbacks to fields and methods. 
+*   [Espresso](https://developer.android.com/training/testing/espresso/) Use Espresso to write concise, beautiful, and reliable Android UI tests.
 
 ## Q&A
 **Q1:** What are the libraries or frameworks you have chosen? and why?<br>
