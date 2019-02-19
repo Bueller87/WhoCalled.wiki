@@ -47,5 +47,5 @@ Also add:
 
 
 **Q3:** What are some of the key architecture considerations?<br>
-**A3:** My overall approach was to implement a clean, extendable, maintainable and testable example. We all have built small proof of concept prototypes only for that code to become the product's code base. With this in mind I chose an extensible MVVM design pattern using the Android Architecture Components. We can there easily extend this app to resemble the Hiya app's functionality by adding a ViewPager or TabLayout to the main activity. Then creating fragments (LookupFragment, BlockListFragment etc) for a modular "plug-in" type design. Each fragment blissfully unaware of the next.  
+**A3:** My overall approach was to implement a clean, extendable, maintainable and testable example. We all have built small proof of concept prototypes only for that code to become the product's code base. With this in mind I chose an extensible MVVM design pattern using the Android Architecture Components. We can therefore easily extend this app to resemble the Hiya app's functionality by adding a ViewPager or TabLayout to the main activity. Then creating fragments (LookupFragment, BlockListFragment etc) for a modular "plug-in" type design. Each fragment blissfully unaware of the next.  
 
